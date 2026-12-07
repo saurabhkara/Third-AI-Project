@@ -44,4 +44,3 @@ function main() {
 
 main()
 
-//Non-deterministic in Nature. We can channelize the response
