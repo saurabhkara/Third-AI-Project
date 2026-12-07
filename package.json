@@ -1,0 +1,24 @@
+{
+  "name": "third-ai-project",
+  "version": "1.0.0",
+  "description": "Understanding System Prompt",
+  "homepage": "https://github.com/saurabhkara/Third-AI-Project#readme",
+  "bugs": {
+    "url": "https://github.com/saurabhkara/Third-AI-Project/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/saurabhkara/Third-AI-Project.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "openai": "^7.71.0"
+  }
+}
